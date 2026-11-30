@@ -1,131 +1,173 @@
 <!DOCTYPE html>
-<html lang="en"> 
+<html lang="en">
 <head>
-    <title>Gary G. Bennett, Ph.D.</title>
-    
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Gary Bennett">    
-    <!--
-	<link rel="shortcut icon" href="favicon.ico"> -->
-    
-    <!-- FontAwesome JS-->
-    <script defer src="assets/fontawesome/js/all.min.js"></script>
-    
-    <!-- Theme CSS -->  
-    <link id="theme-style" rel="stylesheet" href="assets/css/theme-6.css">
-</head> 
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gary G. Bennett</title>
+<meta name="description" content="Gary G. Bennett, psychologist and Dean of Trinity College of Arts &amp; Sciences at Duke University: research, publications, teaching, and talks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+<style>
+.sch { max-width: 960px; }
+.sch section { padding: 56px 0; border-top: 1px solid var(--rule); }
+.sch h2 { font-size: 1.6rem; font-weight: 700; margin-bottom: 20px; }
+.intro { display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start; padding: 32px 0 56px; }
+.intro .text { flex: 2 1 420px; display: flex; flex-direction: column; gap: 14px; }
+.intro h1 { font-size: clamp(2.2rem, 4.6vw, 3rem); font-weight: 700; letter-spacing: -0.02em; }
+.intro .who { font-family: var(--display); color: var(--soft); font-size: 1rem; }
+.intro figure { flex: 1 1 220px; max-width: 300px; margin: 0; }
+.intro figure img { border-radius: 6px; width: 100%; }
+.pubs { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.pubs li { font-size: 1rem; line-height: 1.5; padding-left: 1.2em; text-indent: -1.2em; }
+.pubs i { font-style: italic; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px 48px; }
+.cols h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+.cols p { font-size: 1.02rem; }
+.facts { list-style: none; margin: 0; padding: 0; }
+.facts li { display: flex; flex-wrap: wrap; gap: 2px 20px; padding: 9px 0; border-top: 1px solid var(--rule); font-size: 1rem; }
+.facts b { flex: 0 0 6.5rem; font-family: var(--display); font-variant-numeric: tabular-nums; }
+.facts span { flex: 1 1 16rem; }
+.todo { font-family: var(--display); font-size: 0.9rem; background: var(--accent-wash); color: var(--accent); padding: 2px 6px; border-radius: 3px; }
+.hero-wide { margin: 0 0 16px; }
+.hero-wide img { width: 100%; border-radius: 6px; }
+.strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; padding-bottom: 56px; }
+.strip figure, .pair figure, .wide { margin: 0; }
+.strip img, .pair img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 6px; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 28px; }
+.wide { margin-bottom: 28px; }
+#talks .watch { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.wide img { width: 100%; max-height: 460px; object-fit: cover; border-radius: 6px; }
+</style>
+</head>
 <body>
-    
-<header class="header text-center">	    
-    <nav class="navbar navbar-expand-lg navbar-dark">
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        
-        <div id="navigation" class="collapse navbar-collapse flex-column">
-            <div class="profile-section pt-3 pt-lg-0">
-                <img class="profile-image mb-3 rounded-circle mx-auto" 
-                     src="assets/images/20260113_bennett008.jpg" alt="image">
-                
-                <div class="bio mb-3">
-                    Dean of Trinity College of Arts & Sciences at Duke University, leading a world-class academic research organization.
-                </div>
 
-                <ul class="social-list list-inline py-3 mx-auto">
-                    <li class="list-inline-item"><a href="https://x.com/drgarybennett"><i class="fab fa-twitter fa-fw"></i></a></li>
-                    <li class="list-inline-item"><a href="https://instagram.com/drgarybennett"><i class="fab fa-instagram fa-fw"></i></a></li>
-					<li class="list-inline-item"><a href="https://www.linkedin.com/in/bennettgary?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"><i class="fab fa-linkedin-in fa-fw"></i></a></li>
-										</li>
-					            </ul>
-                <hr> 
-            </div>
-				<ul class="navbar-nav flex-column text-start">
-					<li class="nav-item">
-					    <a class="nav-link active" href="index.html"><i class="fas fa-home fa-fw me-2"></i>About Gary<span class="sr-only">(current)</span></a>
-					</li>
-					<!--<li class="nav-item">
-					    <a class="nav-link" href="vision.html"><i class="fas fa-bookmark fa-fw me-2"></i>Leadership Vision</a>
-					</li>-->
-					<li class="nav-item">
-					    <a class="nav-link" href="scholarship.html"><i class="fas fa-user fa-fw me-2"></i>Scholarship</a>
-					
-				</ul>
-
-			
-        </div>
-    </nav>
+<header class="wrap top sch">
+  <a class="name" href="#top">Gary G. Bennett</a>
+  <nav aria-label="Sections">
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#talks">Talks</a>
+    <a href="#cv">Background</a>
+  </nav>
 </header>
-    
-<div class="main-wrapper">
-	    
-<article class="about-section py-5">
-<div class="container">
 
-<h2 class="title mb-3">About Gary Bennett</h2>
+<main id="top" class="wrap sch">
 
-<figure>
-    <img class="img-fluid" src="assets/images/IMG_3201.JPEG" alt="image">
-</figure>
-
-<p>
-Gary G. Bennett, Ph.D., serves as Dean of Trinity College of Arts & Sciences at Duke University, where he leads one of the institution’s largest and most comprehensive academic units. Trinity College spans the arts, humanities, social sciences, and natural sciences; educates the majority of Duke’s undergraduates; and supports the university’s largest doctoral population. The college operates at substantial scale, encompassing nearly 1,000 faculty, approximately 600 staff, more than 8,000 students, and an annual operating budget approaching half a billion dollars. </p>
-
-<p>As dean, Bennett is responsible for faculty excellence, financial stewardship, fundraising, capital planning, and long-term academic strategy within a complex research university. During his tenure, the college has added more than 120 faculty across its divisions, implemented Duke’s first undergraduate curriculum revision in more than 25 years, achieved record fundraising with particular emphasis on endowed professorships and facilities renewal, and launched new efforts to strengthen research support and infrastructure.</p>
-	
-<figure>
-    <img class="img-fluid" src="assets/images/IMG_0077.jpeg" alt="image">
-</figure>
-
-<h5 class="mt-5">University-Wide Leadership</h5>
-
-<p>
-From 2018 to 2023, Bennett served as Vice Provost for Undergraduate Education, providing university-wide leadership for Duke’s highly-regarded undergraduate experience.  In that role, he oversaw a 15-unit portfolio spanning advising, academic support, financial aid, study abroad, nationally competitive scholarships, and co-curricular programs. He raised significant philanthropic support to expand undergraduate access and innovation and led efforts to extend affordability and opportunity through initiatives such as DukeLIFE, which supports first-generation and low-income students, and the Initiative for the Carolinas. He co-created QuadEx, a wholesale reimagining of Duke's residential experience, partnered closely with senior leadership and trustees on undergraduate policy, and helped guide the institution through the undergraduate dimensions of the COVID-19 pandemic. He has also chaired several university working groups and provided thought leadership on athletics, with particular attention to realignment dynamics, NIL, and the evolving governance, financial, and academic dimensions of college sports. </p>
-
-
-<figure>
-    <img class="img-fluid" src="assets/images/IMG_0076.jpeg" alt="image">
-</figure>
-
-<h5 class="mt-5">Research</h5>
-
-<p>
-Bennett is a professor of psychology and neuroscience, global health, medicine, and nursing, and the founding director of the Duke Digital Health Science Center. A nationally recognized scholar in digital health and behavioral medicine, he has authored nearly 200 peer-reviewed publications and maintained continuous federal research funding for more than two decades. His research helped establish early technology-enabled behavioral interventions and has influenced clinical practice, policy guidance, and large-scale implementation in health systems. This scholarly foundation shapes how he leads institutions, grounding his work in a lived understanding of faculty incentives, disciplinary cultures, and the norms of academic self-governance.</p>
-
-<figure>
-    <img class="img-fluid" src="assets/images/20221129_bennett_students021.jpg" alt="image">
-</figure>
-
-<h5 class="mt-5">From Ideas to Impact</h5>
-
-<p>
-Alongside his academic leadership, Bennett has founded and successfully exited multiple mission-aligned digital health companies. He is a co-founder of Crimson Health Solutions, which developed digital disease management interventions and was acquired by Health Dialog in 2007, and Scale Down, a digital obesity treatment venutre acquired by Anthem in 2017. He is also a co-founder of Coeus Health, a provider of health application programming interfaces. Across these ventures, he held responsibility for strategy, capitalization, team development, and execution. This operating experience informs his work as a dean, strengthening his ability to evaluate risk, align resources, and translate strategy into action while honoring academic values and culture.</p>
-
-<figure>
-    <img class="img-fluid" src="assets/images/20220820_bennettmovein003-2.jpg" alt="image">
-</figure>
-
-<h5 class="mt-5">Education and Academic Roles</h5>
-
-<p>
-Bennett began his academic career on the faculties of the Harvard School of Public Health and the Dana-Farber Cancer Institute before joining Duke University in 2009. He earned his bachelor’s degree from Morehouse College and his AM and PhD in clinical health psychology from Duke University, where he also completed his clinical internship. He was the Alonzo Smythe Yerby Postdoctoral Fellow in Social Epidemiology at Harvard. He is a proud Duke alumnus, faculty member, and institutional steward.</p>
-
-
-<figure>
-    <img class="img-fluid" src="assets/images/IMG_0075.jpeg" alt="image">
-</figure>
-
-</div>
-</article>
-
-<footer class="footer text-center py-2 theme-bg-dark"></footer>
-
+<div class="intro">
+  <div class="text">
+    <h1>Gary G. Bennett</h1>
+    <p class="who">Dean of Trinity College of Arts &amp; Sciences and Professor of Psychology &amp; Neuroscience, Global Health, Medicine, and Nursing, Duke University</p>
+    <p>I am a behavioral scientist, teacher, and academic leader. My research asks how people living with chronic disease can make lasting changes in their health, and how digital tools can bring effective care to patients who are usually left out of it.</p>
+    <p>I am Dean of Trinity College of Arts &amp; Sciences at Duke, the university’s founding college, and from 2018 to 2023 I was Duke’s Vice Provost for Undergraduate Education. As vice provost I founded DukeLIFE for first-generation and lower-income students, championed free tuition for eligible families from the Carolinas, and co-created QuadEx, Duke’s four-year residential model. As dean I have led the first major revision of the undergraduate curriculum in more than 25 years.</p>
+    <p>I came to this work from Morehouse College, where a faculty member’s attention changed the direction of my life. I trained in clinical health psychology at Duke, spent six years on the faculty of the Harvard School of Public Health and Dana-Farber Cancer Institute, and returned to Duke in 2009. Much of what I have done since, in the classroom and in administration, has been an effort to give students that same kind of attention.</p>
+    <p>I am married and the father of two daughters. Away from work I write, cook, experiment with new technology, and sing karaoke.</p>
+  </div>
+  <figure>
+    <img src="assets/images/site/20260113_bennett008.jpg" width="933" height="1400" alt="Portrait of Gary Bennett in a blue suit, standing in a stone arcade at Duke">
+  </figure>
 </div>
 
-<script src="assets/plugins/popper.min.js"></script> 
-<script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script> 
+<figure class="hero-wide">
+  <img src="assets/images/site/032818b_movein007.jpg" width="1600" height="1067" alt="Gary Bennett kneeling at the center of a large, cheering group of student volunteers in orange, pink, and purple shirts on move-in day">
+  <figcaption>Move-in day with student volunteers.</figcaption>
+</figure>
+
+<div class="strip" aria-label="More photographs">
+  <figure><img src="assets/images/site/032818b_fymovein171.jpg" width="1600" height="1067" alt="Gary Bennett carrying a large box up a residence hall stairwell alongside student volunteers"><figcaption>Carrying boxes on move-in day</figcaption></figure>
+  <figure><img src="assets/images/site/20221129_bennett_students001.jpg" width="1600" height="1067" alt="Gary Bennett talking with a group of students holding handmade signs at an outdoor campus event"><figcaption>With students at a campus event, 2022</figcaption></figure>
+  <figure><img src="assets/images/site/20220820_movein003.jpg" width="1600" height="1067" alt="Gary Bennett carrying a mattress pad and a box, laughing with a first-year student carrying her bags"><figcaption>Move-in day, 2022</figcaption></figure>
+  <figure><img src="assets/images/site/20240512b_commencement202.jpg" width="1400" height="933" alt="Gary Bennett at the podium during commencement"><figcaption>Commencement, 2024</figcaption></figure>
+</div>
+
+<section id="research">
+  <h2>Research</h2>
+  <div class="stack read">
+    <p>My lab designs, tests, and disseminates digital treatments for obesity and related conditions, including hypertension. Much of the work takes place in community health centers, where patients often lack access to specialist care and are underrepresented in clinical trials.</p>
+    <p>Our interactive obesity treatment approach combines personalized behavioral goals, self-monitoring, and responsive feedback delivered by app, text message, web, and automated phone calls. In a series of randomized and pragmatic trials, among them Shape, Track, Balance, Charge, and Nourish, these approaches produced clinically meaningful results for patients in everyday primary care. The findings have informed clinical practice and professional guidelines.</p>
+    <p>The work has been funded continuously by the National Institutes of Health for more than two decades, through eight major awards as principal investigator. In 2013 I founded the Duke Digital Health Science Center. I am a past president of the Society of Behavioral Medicine and have served on guideline panels for the American Psychological Association and the American Heart Association, on NIH review panels, and on National Academies committees.</p>
+  </div>
+  <div class="pair">
+    <figure><img src="assets/images/site/IMG_3201.jpg" width="1400" height="984" alt="Gary Bennett giving a research talk from a lectern"><figcaption>Giving a research talk</figcaption></figure>
+    <figure><img src="assets/images/site/IMG_0078.jpg" width="1140" height="760" alt="Gary Bennett listening to a faculty colleague in a research lab"><figcaption>Visiting a colleague’s lab</figcaption></figure>
+  </div>
+  <div class="cols" style="margin-top: 28px">
+    <div><h3>Digital treatment in primary care</h3><p>Low-cost, technology-delivered treatment for weight, diet, and blood pressure that clinicians can offer during ordinary care.</p></div>
+    <div><h3>Health equity</h3><p>Designing for medically vulnerable populations from the start, so that technology narrows health disparities instead of widening them.</p></div>
+    <div><h3>Building better interventions</h3><p>Methods, including the multiphase optimization strategy, for deciding which parts of a treatment actually help.</p></div>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Selected publications</h2>
+  <p style="margin-bottom: 20px">Nearly 200 peer-reviewed papers, including:</p>
+  <ul class="pubs">
+    <li>Miller HN, Askew S, Berger MB, et al. Effects of a digital intervention to improve DASH and blood pressure among US adults. <i>Hypertension</i>. 2025;82:370–381.</li>
+    <li>Davidson KW, Bacon SL, Bennett GG, et al. Accomplishing breakthroughs in behavioural medicine research. <i>Nature Human Behaviour</i>. 2021;5:813–815.</li>
+    <li>McVay MA, Bennett GG, Steinberg D, Voils CI. Dose-response research in digital health interventions: concepts, considerations, and challenges. <i>Health Psychology</i>. 2019;38:1168–1174.</li>
+    <li>Bennett GG, Steinberg D, Askew S, et al. Effectiveness of an app and provider counseling for obesity treatment in primary care. <i>American Journal of Preventive Medicine</i>. 2018;55:777–786.</li>
+    <li>Steinberg D, Bennett GG, Svetkey L. The DASH diet, 20 years later. <i>JAMA</i>. 2017;317:1529–1530.</li>
+    <li>Steinberg DM, Askew S, Lanpher MG, Foley PB, Levine EL, Bennett GG. The effect of a “maintain, don’t gain” approach to weight management on depression among Black women: results from a randomized controlled trial. <i>American Journal of Public Health</i>. 2014;104:1766–1773.</li>
+    <li>Bennett GG, Foley P, Levine E, et al. Behavioral treatment for weight gain prevention among Black women in primary care practice: a randomized clinical trial. <i>JAMA Internal Medicine</i>. 2013;173:1770–1777.</li>
+    <li>Bennett GG, Warner ET, Glasgow RE, et al. Obesity treatment for socioeconomically disadvantaged patients in primary care practice. <i>Archives of Internal Medicine</i>. 2012;172:565–574.</li>
+    <li>Bennett GG, Glasgow RE. The delivery of public health interventions via the Internet: actualizing their potential. <i>Annual Review of Public Health</i>. 2009;30:273–292.</li>
+  </ul>
+</section>
+
+<section id="teaching">
+  <h2>Teaching and mentoring</h2>
+  <figure class="wide"><img src="assets/images/site/IMG_0076.jpg" width="1140" height="760" alt="Gary Bennett laughing with a student outdoors under a flowering tree"><figcaption>On campus with a student</figcaption></figure>
+  <div class="cols">
+    <div><h3>In the classroom</h3><p>I have taught undergraduates in health behavior change, digital health, research methods, and the global obesity epidemic. Teaching in FOCUS, Duke’s first-year cohort program, shaped me as an instructor and gave me some of my longest-lasting relationships with students. Students rated my courses among the top 5% at Duke in nearly every semester from 2010 to 2017.</p></div>
+    <div><h3>Mentoring</h3><p>I have mentored undergraduate researchers, graduate students, postdoctoral fellows, and junior faculty across psychology, neuroscience, epidemiology, public health, nutrition, and computer science, with particular attention to scientists from groups underrepresented in research. Former trainees now lead research programs of their own.</p></div>
+    <div><h3>Building programs</h3><p>As founding director of undergraduate studies at the Duke Global Health Institute, I led the committee that created Duke’s global health co-major, one of the first undergraduate global health majors in the country.</p></div>
+  </div>
+  <p style="margin-top: 24px; font-size: 1.02rem"><strong>Recognition for teaching and service:</strong> Dean Suzanne Wasiolek Award, Duke Student Government, 2019; Thomas Langford Lectureship Award, 2015.</p>
+</section>
+
+<section id="talks">
+  <h2>Talks, writing, and conversations</h2>
+  <div class="watch" style="margin-top: 0">
+    <a href="https://www.youtube.com/watch?v=byKn3FRzcsA"><em>For students</em><strong>The faculty encounter that changed my path</strong><small>Advice to new Duke students</small></a>
+    <a href="https://www.youtube.com/watch?v=3uW8turV7eY&amp;t=2118s"><em>For families · 1 minute</em><strong>Helping students find their own way</strong><small>Trinity family webinar</small></a>
+    <a href="https://www.youtube.com/watch?v=Xc_s7dCklGg"><em>On research</em><strong>Improving health, digitally</strong><small>Duke Forward keynote</small></a>
+    <a href="https://trinity.duke.edu/news/freedom-fail-how-deans-lesson-shaped-his-leadership"><em>Essay</em><strong>Freedom to fail</strong><small>How a lesson from a senior educator shaped my leadership</small></a>
+    <a href="https://meditatehappier.com/podcast/tph/dixon-bennett"><em>Podcast · 2024</em><strong>The science of motivation</strong><small>10% Happier, with T. Morgan Dixon</small></a>
+    <a href="https://www.apa.org/news/podcasts/speaking-of-psychology/improve-health"><em>Podcast · 2022</em><strong>Can an app improve your health?</strong><small>Speaking of Psychology, American Psychological Association</small></a>
+  </div>
+</section>
+
+<section id="cv">
+  <h2>Appointments and education</h2>
+  <ul class="facts">
+    <li><b>2023–</b><span>Dean, Trinity College of Arts &amp; Sciences, Duke University</span></li>
+    <li><b>2018–23</b><span>Vice Provost for Undergraduate Education, Duke University</span></li>
+    <li><b>2015–20</b><span>Bishop-MacDermott Family Professor, Duke University</span></li>
+    <li><b>2013</b><span>Founded the Duke Digital Health Science Center</span></li>
+    <li><b>2012–15</b><span>Founding Director of Undergraduate Studies, Duke Global Health Institute</span></li>
+    <li><b>2009–</b><span>Faculty, Duke University: Psychology &amp; Neuroscience, Global Health, Medicine, and Nursing; Professor since 2014</span></li>
+    <li><b>2003–09</b><span>Assistant Professor, Harvard School of Public Health and Dana-Farber Cancer Institute</span></li>
+    <li><b>2002–03</b><span>Yerby Postdoctoral Fellow, Harvard School of Public Health</span></li>
+    <li><b>2002</b><span>Ph.D., Clinical Health Psychology, Duke University (A.M., 1999)</span></li>
+    <li><b>1997</b><span>B.A., Psychology, magna cum laude, Morehouse College</span></li>
+  </ul>
+  <div class="stack read" style="margin-top: 32px">
+    <h3 style="font-size: 1.1rem; font-weight: 700">Outside roles</h3>
+    <p style="font-size: 1.02rem">I co-founded digital health companies to bring effective treatments to patients beyond individual clinical trials, including Crimson Health Solutions (acquired by Health Dialog, 2007) and Scale Down (acquired by Anthem, 2017). I currently serve as a science advisor to Abbott (Lingo) and Lore Health and on Google’s Consumer Health Advisory Panel.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap row sch">
+    <div class="links">
+      <a href="https://www.linkedin.com/in/bennettgary">LinkedIn</a>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>
