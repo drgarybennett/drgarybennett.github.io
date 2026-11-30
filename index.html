@@ -39,6 +39,18 @@
 .wide { margin-bottom: 28px; }
 #talks .watch { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 .wide img { width: 100%; max-height: 460px; object-fit: cover; border-radius: 6px; }
+.zoom { display: block; cursor: zoom-in; border-radius: 6px; }
+.zoom:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.zoom img { transition: opacity 0.15s ease; }
+.zoom:hover img { opacity: 0.92; }
+.lightbox { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 96vh; overflow: visible; }
+.lightbox::backdrop { background: rgba(10, 12, 14, 0.88); }
+.lightbox figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.lightbox img { max-width: 94vw; max-height: 86vh; width: auto; height: auto; border-radius: 4px; }
+.lightbox figcaption { color: #ffffff; font-family: var(--display); font-size: 0.95rem; text-align: center; max-width: 60ch; }
+.lightbox .close { position: fixed; top: 14px; right: 18px; min-width: 44px; min-height: 44px; border: 0; border-radius: 22px; background: rgba(255,255,255,0.15); color: #ffffff; font-size: 1.6rem; line-height: 1; cursor: pointer; }
+.lightbox .close:focus-visible { outline: 3px solid #ffffff; }
+@media (prefers-reduced-motion: reduce) { .zoom img { transition: none; } }
 </style>
 </head>
 <body>
@@ -66,20 +78,20 @@
     <p>I am married and the father of two daughters. Away from work I write, cook, experiment with new technology, and sing karaoke.</p>
   </div>
   <figure>
-    <img src="assets/images/site/20260113_bennett008.jpg" width="933" height="1400" alt="Portrait of Gary Bennett in a blue suit, standing in a stone arcade at Duke">
+    <a class="zoom" href="assets/images/site/20260113_bennett008.jpg" aria-label="Enlarge photo"><img src="assets/images/site/20260113_bennett008.jpg" width="933" height="1400" alt="Portrait of Gary Bennett in a blue suit, standing in a stone arcade at Duke"></a>
   </figure>
 </div>
 
 <figure class="hero-wide">
-  <img src="assets/images/site/032818b_movein007.jpg" width="1600" height="1067" alt="Gary Bennett kneeling at the center of a large, cheering group of student volunteers in orange, pink, and purple shirts on move-in day">
+  <a class="zoom" href="assets/images/site/032818b_movein007.jpg" aria-label="Enlarge photo"><img src="assets/images/site/032818b_movein007.jpg" width="1600" height="1067" alt="Gary Bennett kneeling at the center of a large, cheering group of student volunteers in orange, pink, and purple shirts on move-in day"></a>
   <figcaption>Move-in day with student volunteers.</figcaption>
 </figure>
 
 <div class="strip" aria-label="More photographs">
-  <figure><img src="assets/images/site/032818b_fymovein171.jpg" width="1600" height="1067" alt="Gary Bennett carrying a large box up a residence hall stairwell alongside student volunteers"><figcaption>Carrying boxes on move-in day</figcaption></figure>
-  <figure><img src="assets/images/site/20221129_bennett_students001.jpg" width="1600" height="1067" alt="Gary Bennett talking with a group of students holding handmade signs at an outdoor campus event"><figcaption>With students at a campus event, 2022</figcaption></figure>
-  <figure><img src="assets/images/site/20220820_movein003.jpg" width="1600" height="1067" alt="Gary Bennett carrying a mattress pad and a box, laughing with a first-year student carrying her bags"><figcaption>Move-in day, 2022</figcaption></figure>
-  <figure><img src="assets/images/site/20240512b_commencement202.jpg" width="1400" height="933" alt="Gary Bennett at the podium during commencement"><figcaption>Commencement, 2024</figcaption></figure>
+  <figure><a class="zoom" href="assets/images/site/032818b_fymovein171.jpg" aria-label="Enlarge photo"><img src="assets/images/site/032818b_fymovein171.jpg" width="1600" height="1067" alt="Gary Bennett carrying a large box up a residence hall stairwell alongside student volunteers"></a><figcaption>Carrying boxes on move-in day</figcaption></figure>
+  <figure><a class="zoom" href="assets/images/site/20221129_bennett_students001.jpg" aria-label="Enlarge photo"><img src="assets/images/site/20221129_bennett_students001.jpg" width="1600" height="1067" alt="Gary Bennett talking with a group of students holding handmade signs at an outdoor campus event"></a><figcaption>With students at a campus event, 2022</figcaption></figure>
+  <figure><a class="zoom" href="assets/images/site/20220820_movein003.jpg" aria-label="Enlarge photo"><img src="assets/images/site/20220820_movein003.jpg" width="1600" height="1067" alt="Gary Bennett carrying a mattress pad and a box, laughing with a first-year student carrying her bags"></a><figcaption>Move-in day, 2022</figcaption></figure>
+  <figure><a class="zoom" href="assets/images/site/20240512b_commencement202.jpg" aria-label="Enlarge photo"><img src="assets/images/site/20240512b_commencement202.jpg" width="1400" height="933" alt="Gary Bennett at the podium during commencement"></a><figcaption>Commencement, 2024</figcaption></figure>
 </div>
 
 <section id="research">
@@ -90,8 +102,8 @@
     <p>The work has been funded continuously by the National Institutes of Health for more than two decades, through eight major awards as principal investigator. In 2013 I founded the Duke Digital Health Science Center. I am a past president of the Society of Behavioral Medicine and have served on guideline panels for the American Psychological Association and the American Heart Association, on NIH review panels, and on National Academies committees.</p>
   </div>
   <div class="pair">
-    <figure><img src="assets/images/site/IMG_3201.jpg" width="1400" height="984" alt="Gary Bennett giving a research talk from a lectern"><figcaption>Giving a research talk</figcaption></figure>
-    <figure><img src="assets/images/site/IMG_0078.jpg" width="1140" height="760" alt="Gary Bennett listening to a faculty colleague in a research lab"><figcaption>Visiting a colleague’s lab</figcaption></figure>
+    <figure><a class="zoom" href="assets/images/site/IMG_3201.jpg" aria-label="Enlarge photo"><img src="assets/images/site/IMG_3201.jpg" width="1400" height="984" alt="Gary Bennett giving a research talk from a lectern"></a><figcaption>Giving a research talk</figcaption></figure>
+    <figure><a class="zoom" href="assets/images/site/IMG_0078.jpg" aria-label="Enlarge photo"><img src="assets/images/site/IMG_0078.jpg" width="1140" height="760" alt="Gary Bennett listening to a faculty colleague in a research lab"></a><figcaption>Visiting a colleague’s lab</figcaption></figure>
   </div>
   <div class="cols" style="margin-top: 28px">
     <div><h3>Digital treatment in primary care</h3><p>Low-cost, technology-delivered treatment for weight, diet, and blood pressure that clinicians can offer during ordinary care.</p></div>
@@ -118,7 +130,7 @@
 
 <section id="teaching">
   <h2>Teaching and mentoring</h2>
-  <figure class="wide"><img src="assets/images/site/IMG_0076.jpg" width="1140" height="760" alt="Gary Bennett laughing with a student outdoors under a flowering tree"><figcaption>On campus with a student</figcaption></figure>
+  <figure class="wide"><a class="zoom" href="assets/images/site/IMG_0076.jpg" aria-label="Enlarge photo"><img src="assets/images/site/IMG_0076.jpg" width="1140" height="760" alt="Gary Bennett laughing with a student outdoors under a flowering tree"></a><figcaption>On campus with a student</figcaption></figure>
   <div class="cols">
     <div><h3>In the classroom</h3><p>I have taught undergraduates in health behavior change, digital health, research methods, and the global obesity epidemic. Teaching in FOCUS, Duke’s first-year cohort program, shaped me as an instructor and gave me some of my longest-lasting relationships with students. Students rated my courses among the top 5% at Duke in nearly every semester from 2010 to 2017.</p></div>
     <div><h3>Mentoring</h3><p>I have mentored undergraduate researchers, graduate students, postdoctoral fellows, and junior faculty across psychology, neuroscience, epidemiology, public health, nutrition, and computer science, with particular attention to scientists from groups underrepresented in research. Former trainees now lead research programs of their own.</p></div>
@@ -169,5 +181,34 @@
   </div>
 </footer>
 
+<dialog class="lightbox" id="lightbox" aria-label="Enlarged photo">
+  <button class="close" type="button" aria-label="Close">&times;</button>
+  <figure><img src="" alt=""><figcaption></figcaption></figure>
+</dialog>
+
+<script>
+(function () {
+  var box = document.getElementById('lightbox');
+  if (!box || typeof box.showModal !== 'function') return;
+  var big = box.querySelector('img');
+  var cap = box.querySelector('figcaption');
+  document.querySelectorAll('a.zoom').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      e.preventDefault();
+      var img = link.querySelector('img');
+      var fig = link.closest('figure');
+      var fc = fig ? fig.querySelector('figcaption') : null;
+      big.src = link.getAttribute('href');
+      big.alt = img.alt;
+      cap.textContent = fc ? fc.textContent : '';
+      cap.hidden = !fc;
+      box.showModal();
+    });
+  });
+  box.querySelector('.close').addEventListener('click', function () { box.close(); });
+  box.addEventListener('click', function (e) { if (e.target === box || e.target === big) box.close(); });
+  box.addEventListener('close', function () { big.removeAttribute('src'); });
+})();
+</script>
 </body>
 </html>
